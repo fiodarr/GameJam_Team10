@@ -111,7 +111,7 @@ public class CameraTool : MonoBehaviour
         int idx = Random.Range(0, typeLists[biggestOccurancies].Count);
         Thing caughtThing = typeLists[biggestOccurancies][idx];
         Debug.Log($"Made Photo of: {caughtThing.GetMetaData().Type} {caughtThing.GetMetaData().Name}");
-        NewsEvents.PhotoMade(typeLists[biggestOccurancies][idx]);
+        NewsEvents.PhotoMade(caughtThing.GetMetaData());
     }
 
     private void InitTypeContainers()

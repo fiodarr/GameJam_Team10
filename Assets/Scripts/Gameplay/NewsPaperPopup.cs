@@ -15,7 +15,7 @@ public class NewsPaperPopup : MonoBehaviour
         NewsEvents.OnPhotoMade += PopUp;
     }
 
-    private void PopUp(Thing meta)
+    private void PopUp(ThingMeta meta)
     {
         
     }
