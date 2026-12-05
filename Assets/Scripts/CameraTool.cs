@@ -8,6 +8,8 @@ public class CameraTool : MonoBehaviour
     private BoxCollider2D _cameraCollider;
     private Rigidbody2D _rigidbody2D;
     private Vector2 _mouseWorldPosition;
+    [SerializeField]
+    private float _zoomRatio = 1.5f;
     
     private List<BoxCollider2D> _enteringColliders =  new List<BoxCollider2D>();
     
@@ -30,6 +32,21 @@ public class CameraTool : MonoBehaviour
         }
         
         _mouseWorldPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+
+        if (Input.GetMouseButtonDown(1))
+        {
+            Vector3 scale = _cameraCollider.transform.localScale;
+            scale.x /= _zoomRatio;
+            scale.y /= _zoomRatio;
+            _cameraCollider.transform.localScale =  scale;
+        }
+        if (Input.GetMouseButtonUp(1))
+        {
+            Vector3 scale = _cameraCollider.transform.localScale;
+            scale.x *= _zoomRatio;
+            scale.y *= _zoomRatio;
+            _cameraCollider.transform.localScale =  scale;
+        }
     }
 
     void FixedUpdate()
@@ -65,19 +82,19 @@ public class CameraTool : MonoBehaviour
     {
         if (!_enteringColliders.Any())
         {
-            Debug.Log("Nothing!");
+            Debug.Log("No Object in the Picture!");
             return;
         }
         foreach (var boxCollider2D in _enteringColliders)
         {
             if (boxCollider2D.gameObject.tag == "Bad")
             {
-                Debug.Log(boxCollider2D.name);
+                Debug.Log("Bad Object: " + boxCollider2D.name);
                 continue;
             }
             if (IsInside(_cameraCollider, boxCollider2D))
             {
-                Debug.Log(boxCollider2D.name);
+                Debug.Log("Good Object: " + boxCollider2D.name);
             }
         }
     }
