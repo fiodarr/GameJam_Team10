@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 150d060e0ec92b145921a3a0495429c4, type: 3}
   m_Name: UFOConfig
   m_EditorClassIdentifier: Assembly-CSharp::MoverConfig
-  moveSpeed: 2
+  moveSpeedX: 3
+  moveSpeedY: 0
   rotationSpeed: 0

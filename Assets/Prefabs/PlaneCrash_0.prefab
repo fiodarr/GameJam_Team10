@@ -77,9 +77,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 165232283
-  m_SortingLayer: 5
-  m_SortingOrder: -1
+  m_SortingLayerID: 1045696515
+  m_SortingLayer: 2
+  m_SortingOrder: -3
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4629089096821003741, guid: a0d7040b04fd4c844bce9bad0a6e5170, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -175,9 +175,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 165232283
-  m_SortingLayer: 5
-  m_SortingOrder: 0
+  m_SortingLayerID: 1045696515
+  m_SortingLayer: 2
+  m_SortingOrder: -2
   m_MaskInteraction: 0
   m_Sprite: {fileID: -586440758817295501, guid: bd144dab8cd73154c816688ce37cdafc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -219,7 +219,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
