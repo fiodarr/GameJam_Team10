@@ -54,6 +54,9 @@ MonoBehaviour:
   capture: {fileID: 557051730761617936}
   headline: {fileID: 2548994624030979482}
   description: {fileID: 1280061941865720154}
+  startingVelocity: 400
+  acceleration: -0.144
+  velocityEndpoint: 0
 --- !u!114 &643504074663886538
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68,6 +71,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NewsPaperPopup
   renderCamera: {fileID: 0}
   cameraRender: {fileID: 8400000, guid: b519b505bcef16dab88deffba8ad78ac, type: 2}
+  emptyPhoto: {fileID: 11400000, guid: 727e3a3909c30df81a4706dc423f9999, type: 2}
 --- !u!1 &519407127396398356
 GameObject:
   m_ObjectHideFlags: 0

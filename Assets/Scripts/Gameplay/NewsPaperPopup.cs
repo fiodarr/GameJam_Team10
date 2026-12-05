@@ -9,6 +9,8 @@ public class NewsPaperPopup : MonoBehaviour
     private NewsPaperPopupView view;
     [SerializeField] private EventReference printSound;
 
+    [SerializeField] private ThingMeta emptyPhoto;
+
     void Awake()
     {
         if (Instance != null)
@@ -24,11 +26,13 @@ public class NewsPaperPopup : MonoBehaviour
     void OnEnable()
     {
         NewsEvents.OnPhotoMade += PopUp;
+        NewsEvents.OnPhotoFailed += Nothingburger;
     }
 
     void OnDisable()
     {
         NewsEvents.OnPhotoMade -= PopUp;
+        NewsEvents.OnPhotoFailed -= Nothingburger;
     }
 
     private void PopUp(ThingMeta meta)
@@ -36,6 +40,11 @@ public class NewsPaperPopup : MonoBehaviour
         Sprite sprite = GetSpriteFromRender();
         view.Show(sprite, meta);
         RuntimeManager.PlayOneShot(printSound);
+    }
+
+    private void Nothingburger()
+    {
+        PopUp(emptyPhoto);
     }
 
     private Sprite GetSpriteFromRender()
