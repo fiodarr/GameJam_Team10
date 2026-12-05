@@ -1,7 +1,9 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class CameraTool : MonoBehaviour
 {
@@ -13,14 +15,15 @@ public class CameraTool : MonoBehaviour
     
     private List<BoxCollider2D> _enteringColliders =  new List<BoxCollider2D>();
     
+    private Dictionary<ThingType, float> typeSquares = new Dictionary<ThingType, float>();
+    private Dictionary<ThingType, List<Thing>> typeLists = new Dictionary<ThingType, List<Thing>>();
+    
     void Awake()
     {
         _cameraCollider = GetComponent<BoxCollider2D>();
         _rigidbody2D = GetComponent<Rigidbody2D>();
-    }
-    void Start()
-    {
-        
+
+        InitTypeContainers();
     }
 
     void Update()
@@ -80,23 +83,51 @@ public class CameraTool : MonoBehaviour
 
     private void TakePicture()
     {
+        PurgeTypeContainers();
+        
         if (!_enteringColliders.Any())
         {
             Debug.Log("No Object in the Picture!");
             return;
         }
+        
         foreach (var boxCollider2D in _enteringColliders)
         {
-            if (boxCollider2D.gameObject.tag == "Bad")
+            if (IsInside(_cameraCollider, boxCollider2D) && 
+                boxCollider2D.TryGetComponent(out Thing thing))
             {
-                Debug.Log("Bad Object: " + boxCollider2D.name);
-                continue;
-            }
-            if (IsInside(_cameraCollider, boxCollider2D))
-            {
-                Debug.Log("Good Object: " + boxCollider2D.name);
+                ThingMeta meta = thing.GetMetaData();
+                typeSquares[meta.Type]++;
+                typeLists[meta.Type].Add(thing);
             }
         }
+        
+        ThingType biggestOccurancies = typeSquares.OrderByDescending(x => x.Value).First().Key;
+        if (typeLists[biggestOccurancies].Count == 0)
+        {
+            Debug.Log("No Object in the Picture!");
+            return;
+        }
+        int idx = Random.Range(0, typeLists[biggestOccurancies].Count);
+        Thing caughtThing = typeLists[biggestOccurancies][idx];
+        Debug.Log($"Made Photo of: {caughtThing.GetMetaData().Type} {caughtThing.GetMetaData().Name}");
+        NewsEvents.PhotoMade(typeLists[biggestOccurancies][idx]);
+    }
+
+    private void InitTypeContainers()
+    {
+        typeSquares.Add(ThingType.Good, 0);
+        typeSquares.Add(ThingType.Bad, 0);
+        typeLists.Add(ThingType.Good, new List<Thing>());
+        typeLists.Add(ThingType.Bad, new List<Thing>());
+    }
+
+    private void PurgeTypeContainers()
+    {
+        foreach(ThingType type in typeSquares.Keys.ToArray())
+            typeSquares[type] = 0;
+        foreach (ThingType type in typeLists.Keys.ToArray())
+            typeLists[type].Clear();
     }
 
     private void OnTriggerEnter2D(Collider2D other)

@@ -310,6 +310,7 @@ GameObject:
   - component: {fileID: 389313544}
   - component: {fileID: 389313546}
   - component: {fileID: 389313545}
+  - component: {fileID: 389313547}
   m_Layer: 0
   m_Name: RedSquare
   m_TagString: Bad
@@ -437,6 +438,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &389313547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 389313543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba700c9c935fe5164b5b6890acb2be6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Thing
+  metaData: {fileID: 11400000, guid: 2cc469134c7a73487b639ab00a1e1b9a, type: 2}
 --- !u!1 &568960691
 GameObject:
   m_ObjectHideFlags: 0
@@ -480,6 +494,7 @@ GameObject:
   - component: {fileID: 653095966}
   - component: {fileID: 653095968}
   - component: {fileID: 653095967}
+  - component: {fileID: 653095969}
   m_Layer: 0
   m_Name: GreenSquare
   m_TagString: Good
@@ -607,6 +622,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &653095969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 653095965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba700c9c935fe5164b5b6890acb2be6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Thing
+  metaData: {fileID: 11400000, guid: 3734b2f2cfab41765a3c2b758f34196b, type: 2}
 --- !u!1 &1652510947
 GameObject:
   m_ObjectHideFlags: 0
