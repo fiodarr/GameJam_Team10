@@ -93,12 +93,15 @@ public class CameraTool : MonoBehaviour
         
         foreach (var boxCollider2D in _enteringColliders)
         {
-            if (IsInside(_cameraCollider, boxCollider2D) && 
-                boxCollider2D.TryGetComponent(out Thing thing))
+            if (boxCollider2D.TryGetComponent(out Thing thing))
             {
-                ThingMeta meta = thing.GetMetaData();
-                typeSquares[meta.Type]++;
-                typeLists[meta.Type].Add(thing);
+                if (IsInside(_cameraCollider, boxCollider2D) || thing.GetMetaData().Type == ThingType.Bad)
+                {
+                    ThingMeta meta = thing.GetMetaData();
+                    typeSquares[meta.Type]++;
+                    typeLists[meta.Type].Add(thing);
+                }
+                
             }
         }
         

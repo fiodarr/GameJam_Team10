@@ -56,14 +56,14 @@ TagManager:
   - name: Road
     uniqueID: 2126998911
     locked: 0
+  - name: Things
+    uniqueID: 165232283
+    locked: 0
   - name: StreetLights
     uniqueID: 4038420989
     locked: 0
   - name: CursorCamera
     uniqueID: 779048063
-    locked: 0
-  - name: Things
-    uniqueID: 165232283
     locked: 0
   m_RenderingLayers:
   - Default
