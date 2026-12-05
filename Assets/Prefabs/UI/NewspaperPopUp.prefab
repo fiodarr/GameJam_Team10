@@ -54,6 +54,9 @@ MonoBehaviour:
   capture: {fileID: 557051730761617936}
   headline: {fileID: 2548994624030979482}
   description: {fileID: 1280061941865720154}
+  startingVelocity: 400
+  acceleration: -0.144
+  velocityEndpoint: 0
 --- !u!114 &643504074663886538
 MonoBehaviour:
   m_ObjectHideFlags: 0
