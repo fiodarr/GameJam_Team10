@@ -88,6 +88,7 @@ public class CameraTool : MonoBehaviour
         if (!_enteringColliders.Any())
         {
             Debug.Log("No Object in the Picture!");
+            NewsEvents.PhotoFailed();
             return;
         }
         
