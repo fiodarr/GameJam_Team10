@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
+using FMODUnity;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -12,6 +13,10 @@ public class CameraTool : MonoBehaviour
     private Vector2 _mouseWorldPosition;
     [SerializeField]
     private float _zoomRatio = 1.5f;
+    
+    [SerializeField] private EventReference zoomInSound;
+    [SerializeField] private EventReference zoomOutSound;
+    [SerializeField] private EventReference takePictureSound;
     
     private List<BoxCollider2D> _enteringColliders =  new List<BoxCollider2D>();
     
@@ -42,6 +47,7 @@ public class CameraTool : MonoBehaviour
             scale.x /= _zoomRatio;
             scale.y /= _zoomRatio;
             _cameraCollider.transform.localScale =  scale;
+            RuntimeManager.PlayOneShot(zoomInSound);
         }
         if (Input.GetMouseButtonUp(1))
         {
@@ -49,6 +55,7 @@ public class CameraTool : MonoBehaviour
             scale.x *= _zoomRatio;
             scale.y *= _zoomRatio;
             _cameraCollider.transform.localScale =  scale;
+            RuntimeManager.PlayOneShot(zoomOutSound);
         }
     }
 
@@ -115,6 +122,7 @@ public class CameraTool : MonoBehaviour
         Thing caughtThing = typeLists[biggestOccurancies][idx];
         Debug.Log($"Made Photo of: {caughtThing.GetMetaData().Type} {caughtThing.GetMetaData().Name}");
         NewsEvents.PhotoMade(caughtThing.GetMetaData());
+        RuntimeManager.PlayOneShot(takePictureSound);
     }
 
     private void InitTypeContainers()

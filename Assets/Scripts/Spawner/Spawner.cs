@@ -1,10 +1,12 @@
 using System.Collections;
+using FMODUnity;
 using UnityEngine;
 
 public class Spawner : MonoBehaviour
 {
     [SerializeField] private GameObject prefabToSpawn;
     [SerializeField] private float spawnCooldown = 2f;
+    [SerializeField] private EventReference spawnSound;
 
     void Start()
     {
@@ -20,6 +22,8 @@ public class Spawner : MonoBehaviour
             if (prefabToSpawn != null)
             {
                 Instantiate(prefabToSpawn, transform.position, transform.rotation,  transform);
+                
+                RuntimeManager.PlayOneShot(spawnSound);
             }
 
             yield return wait;

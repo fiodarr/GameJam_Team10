@@ -119,6 +119,30 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &75134889 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1276313252}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &75134893
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 75134889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 454114861
+      Data2: 1307490895
+      Data3: -1609445744
+      Data4: 939643524
+    Path: event:/UFO
 --- !u!1001 &110874847
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -198,7 +222,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1562884797}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1 &122187913
 GameObject:
@@ -425,6 +452,30 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &135074755 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 2095022973}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &135074759
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 135074755}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!1001 &188298931
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -504,7 +555,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 472661690}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1 &315640555
 GameObject:
@@ -597,6 +651,30 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &328465378 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 658229927}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &328465382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 328465378}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: -1245984853
+      Data2: 1179072155
+      Data3: -953255490
+      Data4: -1908759773
+    Path: event:/Boar
 --- !u!4 &344655301 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 891534333171762050, guid: 057d12b4f405e884ebd66f1520d7fe36, type: 3}
@@ -607,6 +685,30 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1802944808096161974, guid: 0fd2e5056a9fd364fb4a6f19d6c6acc7, type: 3}
   m_PrefabInstance: {fileID: 1967719847}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &472661686 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 188298931}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &472661690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 472661686}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!1 &509721838
 GameObject:
   m_ObjectHideFlags: 0
@@ -922,6 +1024,30 @@ MonoBehaviour:
       BarrelClipping: 0.25
       Anamorphism: 0
   BlendHint: 0
+--- !u!1 &544461418 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 4587556243425940482}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &544461422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 544461418}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: -1245984853
+      Data2: 1179072155
+      Data3: -953255490
+      Data4: -1908759773
+    Path: event:/Boar
 --- !u!4 &600367804 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2476748483275425611, guid: 9947188dad341024784b217dd416007b, type: 3}
@@ -1006,7 +1132,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 824520777}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1001 &658229927
 PrefabInstance:
@@ -1023,6 +1152,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Boar
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1245984853
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1179072155
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -953255490
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1908759773
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -1075,7 +1224,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 328465382}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1 &662002399
 GameObject:
@@ -1168,6 +1320,78 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &683585435 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1346585334}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &683585439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683585435}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: -1859817691
+      Data2: 1118141517
+      Data3: -2073106795
+      Data4: 1948536106
+    Path: event:/PlaneCrash
+--- !u!1 &693062411 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1267930114}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &693062415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 693062411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: -1823394893
+      Data2: 1123237051
+      Data3: 2132513418
+      Data4: -1166967176
+    Path: event:/Firetruck
+--- !u!1 &747890690 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1815843833}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &747890694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747890690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!1 &752546930
 GameObject:
   m_ObjectHideFlags: 0
@@ -1406,6 +1630,30 @@ Transform:
   - {fileID: 348870326}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &824520773 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 642713831}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &824520777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 824520773}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!1001 &863971723
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1418,6 +1666,26 @@ PrefabInstance:
       propertyPath: prefabToSpawn
       value: 
       objectReference: {fileID: 2180325475993594075, guid: 788c2c017ab7405428f5349b67e00bc3, type: 3}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Car
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 547242857
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1172803345
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -2122686284
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1332876508
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -1481,7 +1749,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1876382999}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1001 &888687881
 PrefabInstance:
@@ -1554,6 +1825,7 @@ GameObject:
   - component: {fileID: 906076290}
   - component: {fileID: 906076291}
   - component: {fileID: 906076292}
+  - component: {fileID: 906076293}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1725,6 +1997,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
   nonRigidbodyVelocity: 0
   attenuationObject: {fileID: 0}
+--- !u!114 &906076293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906076286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -319741377
+      Data2: 1091430436
+      Data3: 1204621469
+      Data4: 200794245
+    Path: event:/MainTheme
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1005784992
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1740,6 +2043,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Godzilla
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 367978888
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1091789322
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 461089422
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1697546046
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -1804,7 +2127,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1824513615}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1001 &1025018787
 PrefabInstance:
@@ -1954,6 +2280,30 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1065076676 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1956988202}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1065076680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1065076676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 367978888
+      Data2: 1091789322
+      Data3: 461089422
+      Data4: -1697546046
+    Path: event:/Godzilla
 --- !u!1 &1135612330
 GameObject:
   m_ObjectHideFlags: 0
@@ -2003,6 +2353,26 @@ PrefabInstance:
       propertyPath: renderCamera
       value: 
       objectReference: {fileID: 1269389956}
+    - target: {fileID: 643504074663886538, guid: 8fe1c4fe7f1f91f17b98397f6ee4a708, type: 3}
+      propertyPath: printSound.Path
+      value: event:/Print
+      objectReference: {fileID: 0}
+    - target: {fileID: 643504074663886538, guid: 8fe1c4fe7f1f91f17b98397f6ee4a708, type: 3}
+      propertyPath: printSound.Guid.Data1
+      value: -925700905
+      objectReference: {fileID: 0}
+    - target: {fileID: 643504074663886538, guid: 8fe1c4fe7f1f91f17b98397f6ee4a708, type: 3}
+      propertyPath: printSound.Guid.Data2
+      value: 1119782910
+      objectReference: {fileID: 0}
+    - target: {fileID: 643504074663886538, guid: 8fe1c4fe7f1f91f17b98397f6ee4a708, type: 3}
+      propertyPath: printSound.Guid.Data3
+      value: -1164095564
+      objectReference: {fileID: 0}
+    - target: {fileID: 643504074663886538, guid: 8fe1c4fe7f1f91f17b98397f6ee4a708, type: 3}
+      propertyPath: printSound.Guid.Data4
+      value: 1262689829
+      objectReference: {fileID: 0}
     - target: {fileID: 8134404973257554794, guid: 8fe1c4fe7f1f91f17b98397f6ee4a708, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -2097,6 +2467,30 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1375955078467912184, guid: 7b61e00ab3ad57048854283e27a49378, type: 3}
   m_PrefabInstance: {fileID: 5896538237861341409}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1246439733 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1635365921}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1246439737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1246439733}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 454114861
+      Data2: 1307490895
+      Data3: -1609445744
+      Data4: 939643524
+    Path: event:/UFO
 --- !u!1001 &1267930114
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2112,6 +2506,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Firetruck
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1823394893
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1123237051
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 2132513418
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1166967176
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -2180,7 +2594,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 693062415}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!4 &1269389954 stripped
 Transform:
@@ -2207,6 +2624,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 19
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/UFO
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 454114861
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1307490895
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -1609445744
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 939643524
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -2271,8 +2708,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 75134893}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+--- !u!1 &1283547481 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1588126579}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1283547485
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1283547481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+--- !u!1 &1289774424 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1830981800}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1289774428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1289774424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 945914032
+      Data2: 1141003791
+      Data3: 4369062
+      Data4: -1141408509
+    Path: event:/Stroller
 --- !u!4 &1328542427 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5816588747326617724, guid: ac02c9c40728fdf40882424454287c51, type: 3}
@@ -2384,6 +2872,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/PlaneCrash
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1859817691
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1118141517
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -2073106795
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 1948536106
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -2447,7 +2955,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 683585439}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1 &1395835691
 GameObject:
@@ -2540,6 +3051,30 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &1415566233 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1736162537}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1415566237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1415566233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 945914032
+      Data2: 1141003791
+      Data3: 4369062
+      Data4: -1141408509
+    Path: event:/Stroller
 --- !u!1 &1472127148
 GameObject:
   m_ObjectHideFlags: 0
@@ -2647,6 +3182,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 12
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Firetruck
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1823394893
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1123237051
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 2132513418
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1166967176
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: -1
@@ -2714,8 +3269,35 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1650750923}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+--- !u!1 &1562884793 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 110874847}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1562884797
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1562884793}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!1 &1570755529
 GameObject:
   m_ObjectHideFlags: 0
@@ -2886,7 +3468,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1283547485}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1001 &1635365921
 PrefabInstance:
@@ -2903,6 +3488,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/UFO
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 454114861
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1307490895
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -1609445744
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 939643524
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -2967,8 +3572,35 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1246439737}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+--- !u!1 &1650750919 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1522430681}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1650750923
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1650750919}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: -1823394893
+      Data2: 1123237051
+      Data3: 2132513418
+      Data4: -1166967176
+    Path: event:/Firetruck
 --- !u!1 &1663771376
 GameObject:
   m_ObjectHideFlags: 0
@@ -3081,6 +3713,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 18
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Stroller
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 945914032
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1141003791
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 4369062
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1141408509
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: -1
@@ -3144,7 +3796,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1415566237}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1 &1738098216
 GameObject:
@@ -3364,8 +4019,35 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 747890694}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+--- !u!1 &1824513611 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 1005784992}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1824513615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1824513611}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 367978888
+      Data2: 1091789322
+      Data3: 461089422
+      Data4: -1697546046
+    Path: event:/Godzilla
 --- !u!1001 &1830981800
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3381,6 +4063,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Stroller
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 945914032
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1141003791
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 4369062
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1141408509
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -3445,7 +4147,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1289774428}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1 &1844279747
 GameObject:
@@ -3507,6 +4212,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraTool
   _zoomRatio: 1.5
+  zoomInSound:
+    Guid:
+      Data1: 899773256
+      Data2: 1192372159
+      Data3: 856686490
+      Data4: -1590530327
+    Path: event:/ZoomIn
+  zoomOutSound:
+    Guid:
+      Data1: 1800440341
+      Data2: 1265729231
+      Data3: 511086226
+      Data4: 570909461
+    Path: event:/ZoomOut
+  takePictureSound:
+    Guid:
+      Data1: -741995263
+      Data2: 1106409861
+      Data3: 79965105
+      Data4: -1278606580
+    Path: event:/Snap
 --- !u!61 &1844279750
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3633,6 +4359,30 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7812480821991178410, guid: 70b9c9123fc7e9c418016a2db6a75177, type: 3}
   m_PrefabInstance: {fileID: 1409101778923979841}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1876382995 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 863971723}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1876382999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1876382995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 547242857
+      Data2: 1172803345
+      Data3: -2122686284
+      Data4: -1332876508
+    Path: event:/Car
 --- !u!1 &1889744146
 GameObject:
   m_ObjectHideFlags: 0
@@ -3836,6 +4586,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Godzilla
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 367978888
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1091789322
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 461089422
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1697546046
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -3899,7 +4669,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1065076680}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1001 &1967719847
 PrefabInstance:
@@ -3982,6 +4755,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Car
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 547242857
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1172803345
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -2122686284
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1332876508
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: -1
@@ -4049,7 +4842,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2106098472}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1001 &2095022973
 PrefabInstance:
@@ -4130,8 +4926,35 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 135074759}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+--- !u!1 &2106098468 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 2021087464}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2106098472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2106098468}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: 547242857
+      Data2: 1172803345
+      Data3: -2122686284
+      Data4: -1332876508
+    Path: event:/Car
 --- !u!1001 &2128981648
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4147,6 +4970,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/PlaneCrash
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1859817691
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1118141517
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -2073106795
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 1948536106
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -4211,8 +5054,35 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2133742110}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+--- !u!1 &2133742106 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+  m_PrefabInstance: {fileID: 2128981648}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2133742110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2133742106}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901acd3c3e464376bf64448c0096944d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerSound
+  spawnSound:
+    Guid:
+      Data1: -1859817691
+      Data2: 1118141517
+      Data3: -2073106795
+      Data4: 1948536106
+    Path: event:/PlaneCrash
 --- !u!1001 &248241763392196948
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4571,6 +5441,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Boar
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1245984853
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1179072155
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -953255490
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1908759773
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -24.03
@@ -4618,7 +5508,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 544461422}
   m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1001 &5323732685098742469
 PrefabInstance:
