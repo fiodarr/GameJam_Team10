@@ -2353,6 +2353,87 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 63854137506892491, guid: 9ebe5dbeb7548854194fc14c38a32422, type: 3}
   m_PrefabInstance: {fileID: 741511079693333756}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1346585334
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: prefabToSpawn
+      value: 
+      objectReference: {fileID: 4312877224651166531, guid: ea45258aadaa29d4e9dc7cf7cf75702d, type: 3}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnCooldown
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 54.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 10.26
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6096467383204526824, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.764151
+      objectReference: {fileID: 0}
+    - target: {fileID: 6096467383204526824, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_Color.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6096467383204526824, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_Color.r
+      value: 0.07727313
+      objectReference: {fileID: 0}
+    - target: {fileID: 6190967440307873341, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: m_Name
+      value: PlaneSpawner (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
 --- !u!1 &1395835691
 GameObject:
   m_ObjectHideFlags: 0
@@ -4731,6 +4812,7 @@ SceneRoots:
   - {fileID: 1956988202}
   - {fileID: 1005784992}
   - {fileID: 2128981648}
+  - {fileID: 1346585334}
   - {fileID: 1267930114}
   - {fileID: 1635365921}
   - {fileID: 1276313252}
