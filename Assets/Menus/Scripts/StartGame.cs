@@ -1,19 +1,20 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class StartGame : MonoBehaviour
 {
+    [SerializeField] private TMP_InputField nameInput;
+
+    public static string PlayerName { get; private set; }
+
     public void LoadGameplay()
     {
-#if UNITY_EDITOR
-        const string scenePath = "Assets/Scenes/Test.unity";
-        if (!Application.CanStreamedLevelBeLoaded(scenePath))
-        {
-            UnityEditor.SceneManagement.EditorSceneManager.LoadSceneAsyncInPlayMode(
-                scenePath, new LoadSceneParameters(LoadSceneMode.Single));
-            return;
-        }
-#endif
-        SceneManager.LoadScene("Test", LoadSceneMode.Single);
+        if (string.IsNullOrWhiteSpace(nameInput.text))
+            PlayerName = "Peter Parker";
+
+        PlayerName = nameInput.text.Trim();
+
+        SceneManager.LoadScene("Test");
     }
 }
