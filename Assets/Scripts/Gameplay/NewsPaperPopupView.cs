@@ -16,6 +16,8 @@ public class NewsPaperPopupView : MonoBehaviour
     private Vector3 startingPosition;
     
     public static NewsPaperPopupView Instance { get; private set; }
+    
+    private Coroutine showCoroutine;
 
     void Awake()
     {
@@ -34,7 +36,9 @@ public class NewsPaperPopupView : MonoBehaviour
         UpdateSprite(sprite);
         UpdateText(meta);
         view.SetActive(true);
-        StartCoroutine(SlideIn());
+        if(showCoroutine != null)
+            StopCoroutine(showCoroutine);
+        showCoroutine = StartCoroutine(Close());
     }
 
     private void UpdateSprite(Sprite sprite)

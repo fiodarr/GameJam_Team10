@@ -88,6 +88,7 @@ public class CameraTool : MonoBehaviour
         if (!_enteringColliders.Any())
         {
             Debug.Log("No Object in the Picture!");
+            NewsEvents.PhotoFailed();
             return;
         }
         
@@ -98,6 +99,8 @@ public class CameraTool : MonoBehaviour
             {
                 ThingMeta meta = thing.GetMetaData();
                 typeSquares[meta.Type]++;
+                if(meta.Type == ThingType.Bad)
+                    typeSquares[meta.Type] += 1000;
                 typeLists[meta.Type].Add(thing);
             }
         }
