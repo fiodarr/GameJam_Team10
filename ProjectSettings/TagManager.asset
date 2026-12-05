@@ -2,13 +2,17 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
-  tags: []
+  serializedVersion: 3
+  tags:
+  - Good
+  - Bad
+  - CameraObject
+  - CameraBounds
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - CameraObject
   - Water
   - UI
   - 
@@ -41,3 +45,26 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Sky
+    uniqueID: 349950733
+    locked: 0
+  - name: BackBuildings
+    uniqueID: 1045696515
+    locked: 0
+  - name: FrontBuildings
+    uniqueID: 12604267
+    locked: 0
+  - name: Road
+    uniqueID: 2126998911
+    locked: 0
+  - name: Things
+    uniqueID: 165232283
+    locked: 0
+  - name: StreetLights
+    uniqueID: 4038420989
+    locked: 0
+  - name: CursorCamera
+    uniqueID: 779048063
+    locked: 0
+  m_RenderingLayers:
+  - Default
