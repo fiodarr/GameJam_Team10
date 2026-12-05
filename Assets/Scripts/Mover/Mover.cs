@@ -6,14 +6,16 @@ public class Mover : MonoBehaviour
     [SerializeField] private MoverConfig moverConfig;
     
     Rigidbody2D _rb;
-    private float speed;
+    private float speedX;
+    private float speedY;
     private float rotation;
     private float horizontalDirection;
     
     void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
-        speed = moverConfig.moveSpeed;
+        speedX = moverConfig.moveSpeedX;
+        speedY = moverConfig.moveSpeedY;
         rotation = moverConfig.rotationSpeed;
         horizontalDirection = transform.lossyScale.x < 0f ? 1f : -1f;
     }
@@ -21,8 +23,8 @@ public class Mover : MonoBehaviour
     void FixedUpdate()
     {
         _rb.linearVelocity = new Vector2(
-            speed * horizontalDirection,
-            _rb.linearVelocity.y
+            speedX * horizontalDirection,
+            speedY
         );
         
         _rb.angularVelocity = rotation;
