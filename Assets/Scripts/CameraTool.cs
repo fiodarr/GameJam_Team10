@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public class CameraTool : MonoBehaviour
@@ -62,6 +63,11 @@ public class CameraTool : MonoBehaviour
 
     private void TakePicture()
     {
+        if (!_enteringColliders.Any())
+        {
+            Debug.Log("Nothing!");
+            return;
+        }
         foreach (var boxCollider2D in _enteringColliders)
         {
             if (boxCollider2D.gameObject.tag == "Bad")
