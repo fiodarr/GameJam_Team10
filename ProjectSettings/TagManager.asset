@@ -6,11 +6,12 @@ TagManager:
   tags:
   - Good
   - Bad
+  - CameraObject
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - CameraObject
   - Water
   - UI
   - 
