@@ -41,7 +41,7 @@ public class NewsPaperPopup : MonoBehaviour
         RenderTexture active = RenderTexture.active;
         RenderTexture.active = cameraRender;
         
-        Texture2D texture = new Texture2D(cameraRender.width, cameraRender.height, TextureFormat.RGBA32, false);
+        Texture2D texture = new Texture2D(cameraRender.width, cameraRender.height, TextureFormat.RGBA32, false, !cameraRender.sRGB);
         texture.ReadPixels(new Rect(0, 0, cameraRender.width, cameraRender.height), 0, 0);
         texture.Apply();
         
