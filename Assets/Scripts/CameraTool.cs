@@ -5,13 +5,15 @@ using UnityEngine;
 public class CameraTool : MonoBehaviour
 {
     private BoxCollider2D _cameraCollider;
+    private Rigidbody2D _rigidbody2D;
+    private Vector2 _mouseWorldPosition;
     
     private List<BoxCollider2D> _enteringColliders =  new List<BoxCollider2D>();
     
     void Awake()
     {
         _cameraCollider = GetComponent<BoxCollider2D>();
-
+        _rigidbody2D = GetComponent<Rigidbody2D>();
     }
     void Start()
     {
@@ -25,6 +27,13 @@ public class CameraTool : MonoBehaviour
             //Debug.Log("click");
             TakePicture();
         }
+        
+        _mouseWorldPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+    }
+
+    void FixedUpdate()
+    {
+        _rigidbody2D.MovePosition(_mouseWorldPosition);
     }
     
     bool IsInside (BoxCollider2D enterableCollider, BoxCollider2D enteringCollider)
@@ -55,6 +64,11 @@ public class CameraTool : MonoBehaviour
     {
         foreach (var boxCollider2D in _enteringColliders)
         {
+            if (boxCollider2D.gameObject.tag == "Bad")
+            {
+                Debug.Log(boxCollider2D.name);
+                continue;
+            }
             if (IsInside(_cameraCollider, boxCollider2D))
             {
                 Debug.Log(boxCollider2D.name);
