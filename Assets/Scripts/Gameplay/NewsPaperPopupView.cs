@@ -11,6 +11,8 @@ public class NewsPaperPopupView : MonoBehaviour
     [SerializeField] private TextMeshProUGUI description;
     
     public static NewsPaperPopupView Instance { get; private set; }
+    
+    private Coroutine showCoroutine;
 
     void Awake()
     {
@@ -28,7 +30,9 @@ public class NewsPaperPopupView : MonoBehaviour
         UpdateSprite(sprite);
         UpdateText(meta);
         view.SetActive(true);
-        StartCoroutine(Close());
+        if(showCoroutine != null)
+            StopCoroutine(showCoroutine);
+        showCoroutine = StartCoroutine(Close());
     }
 
     private void UpdateSprite(Sprite sprite)
