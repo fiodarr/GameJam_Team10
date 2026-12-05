@@ -9,11 +9,11 @@ public class ExitConfirmation : MonoBehaviour
     [SerializeField] private GameObject menuEventSystem;
 
     private static ExitConfirmation instance;
-    public static bool IsOpen => instance != null && instance.group.blocksRaycasts;
+    public static bool IsOpen => instance && instance.group.blocksRaycasts;
 
     private void Awake()
     {
-        if (instance != null)
+        if (instance)
         {
             gameObject.SetActive(false);
             Destroy(gameObject);
@@ -22,29 +22,24 @@ public class ExitConfirmation : MonoBehaviour
 
         instance = this;
         DontDestroyOnLoad(gameObject);
-        SceneManager.sceneLoaded += SelectEventSystem;
-    }
-
-    private void SelectEventSystem(Scene scene, LoadSceneMode mode)
-    {
-        menuEventSystem.SetActive(false);
-        menuEventSystem.SetActive(EventSystem.current == null);
+        SceneManager.sceneLoaded += (_, _) =>
+        {
+            menuEventSystem.SetActive(false);
+            menuEventSystem.SetActive(!EventSystem.current);
+        };
     }
 
     private void Update()
     {
         if (!Input.GetKeyDown(KeyCode.Escape)) return;
 
-        if (!group.blocksRaycasts)
+        if (group.blocksRaycasts) Close();
+        else
         {
             group.blocksRaycasts = true;
             animator.SetTrigger("Show");
         }
-        else
-            Close();
     }
-
-    public void FinishOpening() => group.interactable = true;
 
     public void Close()
     {
@@ -53,6 +48,7 @@ public class ExitConfirmation : MonoBehaviour
         animator.SetTrigger("Hide");
     }
 
+    public void FinishOpening() => group.interactable = true;
     public void FinishClosing() => group.blocksRaycasts = false;
 
     public void QuitGame()
@@ -62,12 +58,5 @@ public class ExitConfirmation : MonoBehaviour
 #else
         Application.Quit();
 #endif
-    }
-
-    private void OnDestroy()
-    {
-        if (instance != this) return;
-        SceneManager.sceneLoaded -= SelectEventSystem;
-        instance = null;
     }
 }
