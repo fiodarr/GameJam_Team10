@@ -112,14 +112,10 @@ public class CameraTool : MonoBehaviour
                 {
                     ThingMeta meta = thing.GetMetaData();
                     typeSquares[meta.Type]++;
+                    if(meta.Type == ThingType.Bad)
+                        typeSquares[meta.Type] += 1000;
                     typeLists[meta.Type].Add(thing);
                 }
-                
-                ThingMeta meta = thing.GetMetaData();
-                typeSquares[meta.Type]++;
-                if(meta.Type == ThingType.Bad)
-                    typeSquares[meta.Type] += 1000;
-                typeLists[meta.Type].Add(thing);
             }
         }
         
