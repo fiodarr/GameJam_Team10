@@ -15,6 +15,6 @@ public class StartGame : MonoBehaviour
 
         PlayerName = nameInput.text.Trim();
 
-        SceneManager.LoadScene("Test");
+        SceneManager.LoadScene("MainLevel");
     }
 }
