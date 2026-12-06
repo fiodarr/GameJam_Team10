@@ -7,6 +7,8 @@ public class NewsPaperPopup : MonoBehaviour
     [SerializeField] private RenderTexture cameraRender;
     private NewsPaperPopupView view;
 
+    [SerializeField] private ThingMeta emptyPhoto;
+
     void Awake()
     {
         if (Instance != null)
@@ -22,17 +24,24 @@ public class NewsPaperPopup : MonoBehaviour
     void OnEnable()
     {
         NewsEvents.OnPhotoMade += PopUp;
+        NewsEvents.OnPhotoFailed += Nothingburger;
     }
 
     void OnDisable()
     {
         NewsEvents.OnPhotoMade -= PopUp;
+        NewsEvents.OnPhotoFailed -= Nothingburger;
     }
 
     private void PopUp(ThingMeta meta)
     {
         Sprite sprite = GetSpriteFromRender();
         view.Show(sprite, meta);
+    }
+
+    private void Nothingburger()
+    {
+        PopUp(emptyPhoto);
     }
 
     private Sprite GetSpriteFromRender()
