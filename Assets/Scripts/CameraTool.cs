@@ -9,6 +9,8 @@ public class CameraTool : MonoBehaviour
 {
     private BoxCollider2D _cameraCollider;
     private Rigidbody2D _rigidbody2D;
+    private SpriteRenderer spriteRenderer;
+    
     private Vector2 _mouseWorldPosition;
     [SerializeField]
     private float _zoomRatio = 1.5f;
@@ -22,13 +24,15 @@ public class CameraTool : MonoBehaviour
     {
         _cameraCollider = GetComponent<BoxCollider2D>();
         _rigidbody2D = GetComponent<Rigidbody2D>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
+        spriteRenderer.enabled = false;
 
         InitTypeContainers();
     }
 
     void Update()
     {
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButtonDown(0) && Input.GetMouseButton(1))
         {
             //Debug.Log("click");
             TakePicture();
@@ -36,20 +40,28 @@ public class CameraTool : MonoBehaviour
         
         _mouseWorldPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);
 
+        
         if (Input.GetMouseButtonDown(1))
         {
+            /*
             Vector3 scale = _cameraCollider.transform.localScale;
             scale.x /= _zoomRatio;
             scale.y /= _zoomRatio;
             _cameraCollider.transform.localScale =  scale;
+            */
+            spriteRenderer.enabled = true;
         }
         if (Input.GetMouseButtonUp(1))
         {
+            /*
             Vector3 scale = _cameraCollider.transform.localScale;
             scale.x *= _zoomRatio;
             scale.y *= _zoomRatio;
             _cameraCollider.transform.localScale =  scale;
+            */
+            spriteRenderer.enabled = false;
         }
+        
     }
 
     void FixedUpdate()
@@ -94,9 +106,15 @@ public class CameraTool : MonoBehaviour
         
         foreach (var boxCollider2D in _enteringColliders)
         {
-            if (IsInside(_cameraCollider, boxCollider2D) && 
-                boxCollider2D.TryGetComponent(out Thing thing))
+            if (boxCollider2D.TryGetComponent(out Thing thing))
             {
+                if (IsInside(_cameraCollider, boxCollider2D) || thing.GetMetaData().Type == ThingType.Bad)
+                {
+                    ThingMeta meta = thing.GetMetaData();
+                    typeSquares[meta.Type]++;
+                    typeLists[meta.Type].Add(thing);
+                }
+                
                 ThingMeta meta = thing.GetMetaData();
                 typeSquares[meta.Type]++;
                 if(meta.Type == ThingType.Bad)
