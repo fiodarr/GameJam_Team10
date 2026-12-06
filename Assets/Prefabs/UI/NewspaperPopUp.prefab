@@ -71,6 +71,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NewsPaperPopup
   renderCamera: {fileID: 0}
   cameraRender: {fileID: 8400000, guid: b519b505bcef16dab88deffba8ad78ac, type: 2}
+  printSound:
+    Guid:
+      Data1: -925700905
+      Data2: 1119782910
+      Data3: -1164095564
+      Data4: 1262689829
+    Path: event:/Print
   emptyPhoto: {fileID: 11400000, guid: 727e3a3909c30df81a4706dc423f9999, type: 2}
 --- !u!1 &519407127396398356
 GameObject:
