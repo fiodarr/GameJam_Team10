@@ -292,7 +292,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba700c9c935fe5164b5b6890acb2be6a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Thing
-  metaData: {fileID: 11400000, guid: 2cc469134c7a73487b639ab00a1e1b9a, type: 2}
+  metaData: {fileID: 11400000, guid: 42372213e3b4717428601134b4117a57, type: 2}
 --- !u!61 &8657076911510074019
 BoxCollider2D:
   m_ObjectHideFlags: 0

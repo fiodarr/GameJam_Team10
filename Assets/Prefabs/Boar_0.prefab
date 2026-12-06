@@ -180,7 +180,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba700c9c935fe5164b5b6890acb2be6a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Thing
-  metaData: {fileID: 11400000, guid: 2cc469134c7a73487b639ab00a1e1b9a, type: 2}
+  metaData: {fileID: 11400000, guid: a1a6451a512bbdc4bac1688ffa14270c, type: 2}
 --- !u!114 &519902564891229095
 MonoBehaviour:
   m_ObjectHideFlags: 0
