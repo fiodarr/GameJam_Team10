@@ -456,6 +456,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 30
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Balloon
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 841305091
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1160144498
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 417613748
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -797079470
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: -1
@@ -1084,6 +1104,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 15
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -126986256
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1338187578
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 1229978776
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 2089311980
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: -1
@@ -1255,6 +1295,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Boar
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1245984853
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1179072155
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -953255490
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1908759773
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -1789,6 +1849,26 @@ PrefabInstance:
       propertyPath: prefabToSpawn
       value: 
       objectReference: {fileID: 2180325475993594075, guid: 788c2c017ab7405428f5349b67e00bc3, type: 3}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Car
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 547242857
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1172803345
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -2122686284
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1332876508
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -1924,6 +2004,8 @@ GameObject:
   - component: {fileID: 906076287}
   - component: {fileID: 906076290}
   - component: {fileID: 906076291}
+  - component: {fileID: 906076293}
+  - component: {fileID: 906076292}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1938,7 +2020,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 906076286}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!20 &906076288
 Camera:
   m_ObjectHideFlags: 0
@@ -1999,7 +2081,7 @@ Transform:
   m_GameObject: {fileID: 906076286}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.517997, y: 0.93911, z: -5}
+  m_LocalPosition: {x: 0.5183153, y: 0.93911, z: -5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2081,6 +2163,51 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!114 &906076292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906076286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -319741377
+      Data2: 1091430436
+      Data3: 1204621469
+      Data4: 200794245
+    Path: event:/MainTheme
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!114 &906076293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906076286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1001 &1005784992
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2096,6 +2223,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 130
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Godzilla
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 367978888
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1091789322
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 461089422
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1697546046
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -2325,6 +2472,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Balloon
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 841305091
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1160144498
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 417613748
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -797079470
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -2560,6 +2727,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 9
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Bird
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -126986256
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1338187578
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 1229978776
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 2089311980
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -2650,6 +2837,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Firetruck
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1823394893
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1123237051
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 2132513418
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1166967176
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -2745,6 +2952,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 26
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/UFO
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 454114861
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1307490895
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -1609445744
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 939643524
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -2926,6 +3153,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/PlaneCrash
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1859817691
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1118141517
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -2073106795
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 1948536106
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -3109,6 +3356,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Balloon
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 841305091
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1160144498
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 417613748
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -797079470
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: -1
@@ -3285,6 +3552,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Firetruck
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1823394893
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1123237051
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 2132513418
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1166967176
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -3548,6 +3835,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 17
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/UFO
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 454114861
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1307490895
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -1609445744
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 939643524
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -3725,6 +4032,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 18
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Stroller
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 945914032
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1141003791
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 4369062
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1141408509
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: -1
@@ -3896,6 +4223,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Balloon
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 841305091
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1160144498
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 417613748
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -797079470
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -4107,6 +4454,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 15
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Stroller
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 945914032
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1141003791
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 4369062
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1141408509
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -4232,6 +4599,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraTool
   _zoomRatio: 1.5
+  pictureSound:
+    Guid:
+      Data1: -741995263
+      Data2: 1106409861
+      Data3: 79965105
+      Data4: -1278606580
+    Path: event:/Snap
 --- !u!61 &1844279750
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4571,6 +4945,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 60
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Godzilla
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 367978888
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1091789322
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 461089422
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1697546046
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -4652,6 +5046,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 12
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Kid
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 1365029651
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1267881784
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 938037640
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 2048988367
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -4732,6 +5146,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Kid
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 1365029651
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1267881784
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 938037640
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 2048988367
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -4888,6 +5322,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Car
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 547242857
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1172803345
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -2122686284
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1332876508
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -5060,6 +5514,26 @@ PrefabInstance:
       propertyPath: spawnCooldown
       value: 25
       objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Balloon
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: 841305091
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1160144498
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: 417613748
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -797079470
+      objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -5140,6 +5614,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/PlaneCrash
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1859817691
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1118141517
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -2073106795
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: 1948536106
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalScale.x
@@ -5630,6 +6124,26 @@ PrefabInstance:
     - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: spawnCooldown
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Path
+      value: event:/Boar
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data1
+      value: -1245984853
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data2
+      value: 1179072155
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data3
+      value: -953255490
+      objectReference: {fileID: 0}
+    - target: {fileID: 119925225168396409, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
+      propertyPath: spawnSound.Guid.Data4
+      value: -1908759773
       objectReference: {fileID: 0}
     - target: {fileID: 1943413546118349899, guid: 1931252d583d7de4f89b8795a4c9aab6, type: 3}
       propertyPath: m_LocalPosition.x
