@@ -2004,6 +2004,8 @@ GameObject:
   - component: {fileID: 906076287}
   - component: {fileID: 906076290}
   - component: {fileID: 906076291}
+  - component: {fileID: 906076293}
+  - component: {fileID: 906076292}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -2018,7 +2020,7 @@ AudioListener:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 906076286}
-  m_Enabled: 1
+  m_Enabled: 0
 --- !u!20 &906076288
 Camera:
   m_ObjectHideFlags: 0
@@ -2161,6 +2163,51 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!114 &906076292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906076286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -319741377
+      Data2: 1091430436
+      Data3: 1204621469
+      Data4: 200794245
+    Path: event:/MainTheme
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!114 &906076293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906076286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1001 &1005784992
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4554,11 +4601,11 @@ MonoBehaviour:
   _zoomRatio: 1.5
   pictureSound:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -741995263
+      Data2: 1106409861
+      Data3: 79965105
+      Data4: -1278606580
+    Path: event:/Snap
 --- !u!61 &1844279750
 BoxCollider2D:
   m_ObjectHideFlags: 0
