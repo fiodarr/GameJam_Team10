@@ -1,3 +1,4 @@
+using FMODUnity;
 using UnityEngine;
 
 public class NewsPaperPopup : MonoBehaviour
@@ -8,6 +9,7 @@ public class NewsPaperPopup : MonoBehaviour
     private NewsPaperPopupView view;
 
     [SerializeField] private ThingMeta emptyPhoto;
+    [SerializeField] private EventReference printSound;
 
     void Awake()
     {
@@ -37,6 +39,7 @@ public class NewsPaperPopup : MonoBehaviour
     {
         Sprite sprite = GetSpriteFromRender();
         view.Show(sprite, meta);
+        RuntimeManager.PlayOneShot(printSound);
     }
 
     private void Nothingburger()

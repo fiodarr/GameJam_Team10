@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
+using FMODUnity;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -19,6 +20,8 @@ public class CameraTool : MonoBehaviour
     
     private Dictionary<ThingType, float> typeSquares = new Dictionary<ThingType, float>();
     private Dictionary<ThingType, List<Thing>> typeLists = new Dictionary<ThingType, List<Thing>>();
+    
+    [SerializeField] private EventReference pictureSound;
     
     void Awake()
     {
@@ -96,6 +99,7 @@ public class CameraTool : MonoBehaviour
     private void TakePicture()
     {
         PurgeTypeContainers();
+        RuntimeManager.PlayOneShot(pictureSound);
         
         if (!_enteringColliders.Any())
         {

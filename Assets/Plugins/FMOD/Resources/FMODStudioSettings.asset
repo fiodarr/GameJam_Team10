@@ -479,7 +479,10 @@ MonoBehaviour:
   MasterBanks:
   - Master
   Banks:
+  - Ambience
+  - Bad
   - Camera
+  - Good
   - Music
   BanksToLoad: []
   LiveUpdatePort: 9264
