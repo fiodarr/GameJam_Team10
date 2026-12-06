@@ -262,5 +262,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03d55729926e9d147939eb8d5b34ac98, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameTimer
-  timeUntilEnd: 120
+  timeUntilEnd: 60
   timerText: {fileID: 7554582559587933147}

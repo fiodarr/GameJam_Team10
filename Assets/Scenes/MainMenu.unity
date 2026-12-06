@@ -6883,6 +6883,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StartGame
   nameInput: {fileID: 1219224516}
+  fade: {fileID: 727623099, guid: 508c048543cd4de5b87da967b45a4cd0, type: 3}
 --- !u!95 &497785251
 Animator:
   serializedVersion: 7
